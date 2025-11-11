@@ -1,6 +1,6 @@
 import tkinter as tk
 from tkinter import messagebox
-
+#12312312
 class ResizableCalculator:
     def __init__(self, root):
         self.root = root
@@ -149,3 +149,4 @@ if __name__ == "__main__":
     root.resizable(True, True)
     app = ResizableCalculator(root)
     root.mainloop()
+
